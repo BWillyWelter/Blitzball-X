@@ -53,7 +53,7 @@
     "ws": "^8.22.0"
   },
   "devDependencies": {
-    "@capacitor/cli": "^8.5.3",
+    "@capacitor/cli": "^8.7.1",
     "@eslint/js": "^9.39.5",
     "@sparticuz/chromium": "^149.0.0",
     "chrome-launcher": "^1.2.1",
